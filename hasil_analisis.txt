@@ -1,0 +1,29 @@
+=== ANALISIS STATISTIK PERFORMA MAHASISWA (OULAD) ===
+Total Sampel Mahasiswa: 26746 orang
+
+--- Statistik Deskriptif Fitur Numerik ---
+       rata_rata_nilai  studied_credits   total_tugas
+count     26727.000000     26746.000000  26746.000000
+mean         72.828037        77.767330      7.751402
+std          15.564681        39.028491      4.541510
+min           0.000000        30.000000      1.000000
+25%          64.800000        60.000000      4.000000
+50%          75.714286        60.000000      7.000000
+75%          84.055060        90.000000     11.000000
+max         100.000000       630.000000     28.000000
+
+
+--- Rata-rata Nilai Berdasarkan Hasil Akhir (Final Result) ---
+final_result  rata_rata_nilai
+ Distinction        88.053246
+        Fail        64.473471
+        Pass        75.845376
+   Withdrawn        66.556840
+
+
+--- Rata-rata Beban SKS Berdasarkan Hasil Akhir ---
+final_result  studied_credits
+ Distinction        71.759259
+        Fail        77.244236
+        Pass        74.223238
+   Withdrawn        89.574256
